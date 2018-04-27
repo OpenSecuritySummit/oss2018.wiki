@@ -6,6 +6,5 @@ This page includes team members who are part of the logistics team that organize
 * Felipe Zipitría ([fzipi](https://github.com/fzipi)) [**Development**]
 * [fionarichmond](https://github.com/fionarichmond) [**Development**]
 * masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) [**Development**]
-* [JemmaDSmith](https://github.com/JemmaDSmith) [**Development**] [**Design**]
 * Vasil Buraliev ([VasBu](https://github.com/VasBu)) [**Project Management**]
 * Manuel Almeida ([almeidam](https://github.com/almeidam)) [**Project Management**]
