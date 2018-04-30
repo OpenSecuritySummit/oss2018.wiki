@@ -2,9 +2,9 @@ This page includes team members who are part of the logistics team that organize
 
 # The Team 
 
-* Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon)) [**Development**]
-* Felipe Zipitría ([fzipi](https://github.com/fzipi)) [**Development**]
-* [fionarichmond](https://github.com/fionarichmond) [**Development**]
-* masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) [**Development**]
-* Vasil Buraliev ([VasBu](https://github.com/VasBu)) [**Project Management**]
-* Manuel Almeida ([almeidam](https://github.com/almeidam)) [**Project Management**]
+* Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon))
+* Felipe Zipitría ([fzipi](https://github.com/fzipi)) 
+* [fionarichmond](https://github.com/fionarichmond) 
+* masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) 
+* Vasil Buraliev ([VasBu](https://github.com/VasBu)) 
+* Manuel Almeida ([almeidam](https://github.com/almeidam)) 
