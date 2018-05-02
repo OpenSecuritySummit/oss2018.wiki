@@ -14,7 +14,7 @@ Front End Developemnt
 Content Writing
 
 ## Organizational
-* Vasil Buraliev ([VasBu](https://github.com/VasBu))<br/>
+* Vasil Buraliev ([VasBu](https://github.com/VasBu)), [LinkedIn](https://www.linkedin.com/in/vasbu/)<br/>
 Project Management
 * Manuel Almeida ([almeidam](https://github.com/almeidam))<br/>
 Project Management
