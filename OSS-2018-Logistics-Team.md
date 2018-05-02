@@ -4,12 +4,12 @@ This page includes team members who are part of the logistics team that organize
 
 * Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon)), [LinkedIn](https://www.linkedin.com/in/lisa-raynaud-23a3204a/)
 * Felipe Zipitría ([fzipi](https://github.com/fzipi)), [LinkedIn](https://www.linkedin.com/in/felipezipitria/)
-* [fionarichmond](https://github.com/fionarichmond) 
+* [fionarichmond](https://github.com/fionarichmond)__ 
 Content Writing
 * masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) 
-* Regis Philibert [Website](https://www.regisphilibert.com/)
+* Regis Philibert [Website](https://www.regisphilibert.com/)__
 Front End Developemnt
-* Vasil Buraliev ([VasBu](https://github.com/VasBu)) 
+* Vasil Buraliev ([VasBu](https://github.com/VasBu))__
 Project Management
-* Manuel Almeida ([almeidam](https://github.com/almeidam)) 
+* Manuel Almeida ([almeidam](https://github.com/almeidam))__
 Project Management
