@@ -3,7 +3,7 @@ This page includes team members who are part of the logistics team that organize
 # The Team 
 
 * Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon))
-* Felipe Zipitría ([fzipi](https://github.com/fzipi)) 
+* Felipe Zipitría ([fzipi](https://github.com/fzipi))([LinkedIn](https://www.linkedin.com/in/felipezipitria/))
 * [fionarichmond](https://github.com/fionarichmond) 
 * masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) 
 * Vasil Buraliev ([VasBu](https://github.com/VasBu)) 
