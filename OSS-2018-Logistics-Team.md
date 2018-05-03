@@ -9,6 +9,10 @@ Front End Development
 Front End Developemnt
 * masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) 
 
+## Design
+* Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon)), [LinkedIn](https://www.linkedin.com/in/lisa-raynaud-23a3204a/)<br/>
+Web/Graphical Design
+
 ## Content Writing
 * [fionarichmond](https://github.com/fionarichmond)<br/>
 Content Writing
@@ -18,6 +22,3 @@ Content Writing
 Project Management
 * Manuel Almeida ([almeidam](https://github.com/almeidam))<br/>
 Project Management
-
-## Unidentified
-* Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon)), [LinkedIn](https://www.linkedin.com/in/lisa-raynaud-23a3204a/)
