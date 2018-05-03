@@ -5,7 +5,7 @@ This page includes team members who are part of the logistics team that organize
 ## SW Development
 * Felipe Zipitría ([fzipi](https://github.com/fzipi)), [LinkedIn](https://www.linkedin.com/in/felipezipitria/)<br/>
 Front End Development
-* [busy] Regis Philibert [Website](https://www.regisphilibert.com/)<br/>
+* [*busy*] Regis Philibert [Website](https://www.regisphilibert.com/)<br/>
 Front End Developemnt
 * masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) 
 
