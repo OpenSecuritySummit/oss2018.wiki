@@ -14,6 +14,8 @@ Front End Developemnt
 Web/Graphical Design
 * *[available]* Jonathon (@Jonathon at Slack)<br/>
 Web/Graphical Design
+* *[available]* Sarah Cruz (@Sarah Cruz at Slack)<br/>
+Web/Graphical Design
 
 ## Content Writing
 * *[available]* [fionarichmond](https://github.com/fionarichmond)<br/>
