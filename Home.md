@@ -1,1 +1,3 @@
-Welcome to the oss2018 wiki!
+Welcome to the OSS 2018 wiki!
+
+OSS 2018 project team.
