@@ -12,7 +12,7 @@ Front End Developemnt
 ## Design
 * *[busy]* Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon)), [LinkedIn](https://www.linkedin.com/in/lisa-raynaud-23a3204a/)<br/>
 Web/Graphical Design
-* Jonathon (@Jonathon at Slack)
+* Jonathon (@Jonathon at Slack)<br/>
 Web/Graphical Design
 
 ## Content Writing
