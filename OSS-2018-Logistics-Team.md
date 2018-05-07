@@ -7,7 +7,7 @@ This page includes team members who are part of the logistics team that organize
 Front End Development
 * *[busy]* Regis Philibert [Website](https://www.regisphilibert.com/)<br/>
 Front End Developemnt
-* *[waiting response]* masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) 
+* *[not in the team anymore]* masterbunny ([m4sterbunny](https://github.com/m4sterbunny)) 
 
 ## Design
 * *[busy]* Lisa Raynaud ([Lisa-devseccon](https://github.com/Lisa-devseccon)), [LinkedIn](https://www.linkedin.com/in/lisa-raynaud-23a3204a/)<br/>
