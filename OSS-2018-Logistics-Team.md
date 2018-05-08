@@ -3,7 +3,7 @@ This page includes team members who are part of the logistics team that organize
 # The Team 
 
 * *[available]* **Felipe Zipitría** ([fzipi](https://github.com/fzipi)), [LinkedIn](https://www.linkedin.com/in/felipezipitria/)<br/>
-Development
+Development<br/><br/>
 * *[busy]* **Regis Philibert** [Website](https://www.regisphilibert.com/)<br/>
 Developemnt
 * *[not in the team anymore]* **Harrie Bickle** ([m4sterbunny](https://github.com/m4sterbunny)) 
