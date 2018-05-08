@@ -15,6 +15,8 @@ Web/Graphical Design<br/><br/>
 Web/Graphical Design<br/><br/>
 * **Fiona Richmond** [fionarichmond](https://github.com/fionarichmond)<br/>
 Content Writing<br/><br/>
+* **Barbara Prevel** (@BarbaraP at Slack)<br/>
+Content Writing<br/><br/>
 
 ## Not Available
 * *[temporarily busy]* **Lisa Raynaud** ([Lisa-devseccon](https://github.com/Lisa-devseccon)), [LinkedIn](https://www.linkedin.com/in/lisa-raynaud-23a3204a/)<br/>
