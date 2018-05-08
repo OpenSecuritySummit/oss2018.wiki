@@ -1,6 +1,6 @@
 This page includes team members who are part of the logistics team that organize OSS 2018.
 
-# The Team 
+# The Summit Core Logistics Team 
 
 ## Avaialble
 * **Felipe Zipitría** ([fzipi](https://github.com/fzipi)), [LinkedIn](https://www.linkedin.com/in/felipezipitria/)<br/>
