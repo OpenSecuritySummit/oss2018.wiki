@@ -6,7 +6,7 @@ This page includes team members who are part of the logistics team that organize
 Development<br/><br/>
 * *[busy]* **Regis Philibert** [Website](https://www.regisphilibert.com/)<br/>
 Developemnt<br/><br/>
-* *[not in the team anymore]* **Harrie Bickle** ([m4sterbunny](https://github.com/m4sterbunny)) 
+* *[not in the team anymore]* **Harrie Bickle** ([m4sterbunny](https://github.com/m4sterbunny)) <br/>
 Developemnt<br/><br/>
 * *[available]* **Vasil Buraliev** ([VasBu](https://github.com/VasBu)), [LinkedIn](https://www.linkedin.com/in/vasbu/)<br/>
 Project Management, Development<br/><br/>
