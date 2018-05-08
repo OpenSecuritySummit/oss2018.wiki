@@ -1,7 +1,6 @@
 This page includes team members who are part of the logistics team that organize OSS 2018.
 
 # The Team 
-
 * *[available]* **Felipe Zipitría** ([fzipi](https://github.com/fzipi)), [LinkedIn](https://www.linkedin.com/in/felipezipitria/)<br/>
 Development<br/><br/>
 * *[busy]* **Regis Philibert** [Website](https://www.regisphilibert.com/)<br/>
