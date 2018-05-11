@@ -6,9 +6,9 @@ This page includes team members who are part of the logistics team that organize
 * **Felipe Zipitría** ([fzipi](https://github.com/fzipi)), [LinkedIn](https://www.linkedin.com/in/felipezipitria/)<br/>
 *Development*<br/><br/>
 * **Vasil Buraliev** ([VasBu](https://github.com/VasBu)), [LinkedIn](https://www.linkedin.com/in/vasbu/)<br/>
-*Project Management*, *Development*<br/><br/>
+*Project Management*, *Content Edit*, *Development*<br/><br/>
 * **Manuel Almeida** ([almeidam](https://github.com/almeidam))<br/>
-*Project Management*, *Development*<br/><br/>
+*Project Management*, *Content Edit*<br/><br/>
 * **Jonathon** (@Jonathon at Slack)<br/>
 *Web/Graphical Design*<br/><br/>
 * **Sarah Cruz** (@Sarah Cruz at Slack)<br/>
