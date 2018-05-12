@@ -1,2 +1,1 @@
-* How to use Github Project and assign an issue/requirement to yourself
-<iframe width="630" height="345" src="https://www.useloom.com/embed/4af8cc2e2ab24996bfcb784a6684df59" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+* [How to use Github Project and assign an issue/requirement to yourself](https://www.useloom.com/share/4af8cc2e2ab24996bfcb784a6684df59)
