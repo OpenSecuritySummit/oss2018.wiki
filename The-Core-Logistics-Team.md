@@ -19,7 +19,6 @@ This page includes team members who are part of the logistics team that organize
 *Content Writing*<br/><br/>
 
 ## Not Available
-*Web/Graphical Design(<br/><br/>
 * **Regis Philibert** [Website](https://www.regisphilibert.com/)<br/>
 *Developemnt*<br/><br/>
 * **Harrie Bickle** ([m4sterbunny](https://github.com/m4sterbunny)) <br/>
