@@ -9,8 +9,6 @@ This page includes team members who are part of the logistics team that organize
 *Project Management*, *Content Edit*<br/><br/>
 * **Manuel Almeida** ([almeidam](https://github.com/almeidam))<br/>
 *Project Management*, *Content Edit*<br/><br/>
-* **Jonathon** (@Jonathon at Slack)<br/>
-*Web/Graphical Design*<br/><br/>
 * **Sarah Cruz** (@Sarah Cruz at Slack)<br/>
 *Web/Graphical Design*<br/><br/>
 * **Lisa Raynaud** ([Lisa-devseccon](https://github.com/Lisa-devseccon)), [LinkedIn](https://www.linkedin.com/in/lisa-raynaud-23a3204a/)<br/>
@@ -22,7 +20,9 @@ This page includes team members who are part of the logistics team that organize
 
 ## Not Available
 *Web/Graphical Design(<br/><br/>
-* *[temporarily busy]* **Regis Philibert** [Website](https://www.regisphilibert.com/)<br/>
+* **Regis Philibert** [Website](https://www.regisphilibert.com/)<br/>
 *Developemnt*<br/><br/>
-* *[not in the team anymore]* **Harrie Bickle** ([m4sterbunny](https://github.com/m4sterbunny)) <br/>
+* **Harrie Bickle** ([m4sterbunny](https://github.com/m4sterbunny)) <br/>
 *Developemnt*<br/><br/>
+* **Jonathon** (@Jonathon at Slack)<br/>
+*Web/Graphical Design*<br/><br/>
